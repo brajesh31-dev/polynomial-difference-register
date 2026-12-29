@@ -1,0 +1,7 @@
+# Exact difference triangle
+
+State a,b,c,d integer−3..3 and start integer−2..2. Evaluate declared f(x)=ax³+bx²+cx+d by Horner form at five consecutive integer x values. Difference row0 is the five samples. Row k+1 subtracts each preceding entry in row k from the entry immediately after it. Thus row lengths5,4,3,2,1. Repeated ordinary forward differences of unit-spaced polynomial values lower the degree until zero; fourth difference is zero for all supported polynomials. Degree is3/2/1/0 according to first nonzero coefficient; the zero polynomial has degree null. Signed zero is normalized.
+
+The next sample at start+5 is computed from the sum of the five final values of each difference row. Extending the lowest row by zero, then extending each higher row by adding its next lower difference, yields that sum. For a declared polynomial this equals direct evaluation; no assumption about unobserved real data. Independent tests use BigInt direct power expression, and coefficients [1],[-1,1],[1,-2,1],[-1,3,-3,1],[1,-4,6,-4,1] to independently compute each forward difference. Safe bounded ordinary integers are sufficient in production.
+
+Graph coordinates x=25+42i and y=100−75v/scale with scale=max(1,abs five samples,abs next). Both diagrams show the exact next point but independent vertical ranges, with explicit scale receipt. The lines connect samples, not a continuous function. Draft and applied snapshots are distinct; invalid typed values clear only draft diagram, distinct valid Apply records history capped32, Undo restores previous snapshot, Reset clears.
