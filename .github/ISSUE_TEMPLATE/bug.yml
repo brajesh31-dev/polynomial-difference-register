@@ -1,0 +1,16 @@
+name: Difference triangle or layout discrepancy
+description: Report reproducible declared-polynomial behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: polynomial
+    attributes:
+      label: Synthetic coefficients, first x and draft or applied state
+    validations:
+      required: true
+  - type: textarea
+    id: values
+    attributes:
+      label: Expected and observed difference cells, browser and viewport
+    validations:
+      required: true
