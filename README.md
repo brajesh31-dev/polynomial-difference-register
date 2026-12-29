@@ -38,7 +38,17 @@ flowchart TD
 ```
 
 ## Run and verify
-Serve static site directory over HTTP; runtime dependency-free. Node24 npm test covers all12005 bounded combinations, each of 15 triangle cells, all direct samples and next values against independent BigInt oracle, degree cases, bounds and history. Hosted browser tests actual table cells and SVG markers, draft isolation, Apply/Undo/Reset, cubic/linear/constant/zero cases, keyboard/touch and narrow viewports. These are intended gates until actual hosted verification.
+Serve static site directory over HTTP; runtime dependency-free. Node24 npm test covers all12005 bounded combinations, each of 15 triangle cells, all direct samples and next values against independent BigInt oracle, degree cases, bounds and history. Hosted browser tests actual table cells and SVG markers, draft isolation, Apply/Undo/Reset, cubic/linear/constant/zero cases, keyboard/touch and narrow viewports. These gates passed on the verified published source; see the evidence below.
+
+## Verified deployment (2026-12-29)
+
+The exact original 26-file source commit [cf41915](https://github.com/brajesh31-dev/polynomial-difference-register/commit/cf419156637cfd085c33ba70fc1e3602b3b5969b) passed [Pages run 52512804210](https://github.com/brajesh31-dev/polynomial-difference-register/actions/runs/52512804210): three Node suites, real Chromium fixtures at eight viewport/motion combinations, artifact and deployment. [CodeQL run 52512804257](https://github.com/brajesh31-dev/polynomial-difference-register/actions/runs/52512804257) passed both analyses; the logs confirm 4/4 JavaScript files, 2/2 Actions files and 1/1 HTML file extracted, with results uploaded. The original sitemap was validated as balanced XML with its one exact canonical route. A manifest check paused the standard generated-output `.gitignore` at 11 files; the exact reviewed manifest and harmless three exclusions were reconciled through the normal approval process, preserving all original paths and contents.
+
+The model fixture passed 300,137 strict assertions, and a separate closed-form forward-difference BigInt oracle passed another 360,150 strict comparisons across all 12,005 bounded states, including degree, scale, samples, all triangle cells and next declared sample.
+
+An independent live browser replay confirmed the default x² rows [0,1,4,9,16], [1,3,5,7], [2,2,2], [0,0], [0], right-edge sum 25 and next marker (235,25). Drafting x³ left the applied table at 25 until Apply, after which f(5)=125, third differences [6,6] and right-edge 64+37+18+6+0. The linear preset 2x+1 at start −2 gave [−3,−1,1,3,5] and next 7; constant 3 produced next 3; the zero polynomial produced next 0 and all marker y coordinates 100. Undo restored the constant; coefficient 4 invalidated the draft without changing the applied table; Reset restored x² and history zero. No desktop document overflow or app-origin error was observed.
+
+At the checked checkpoint GitHub showed zero open code scanning, dependency vulnerability, malware and secret scanning alerts, main only, and no open pull requests or issues. This is a dated verification observation, not a universal security, accessibility or forecasting claim.
 
 ## Sources and limits
 Official [NIST DLMF interpolation](https://dlmf.nist.gov/3.3) supplies general divided-difference and known-polynomial context. No source tables, lecture examples, art, prose or implementation copied. NASA Space Apps Create Your Own Challenge is broad independent educational inspiration only, no official participation or affiliation. This model uses explicitly declared synthetic polynomials; no real observations, statistical inference, forecasting, investment/medical/hazard claims, personal data, storage, external runtime or audio.
