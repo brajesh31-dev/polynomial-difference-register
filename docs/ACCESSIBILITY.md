@@ -1,0 +1,3 @@
+# Accessibility
+
+Native bounded numeric inputs and buttons support keyboard/touch. Visible labels, explicit invalid status, applied and draft numeric receipts identify degree and exact next value. The actual triangle uses semantic row/column headers, caption and highlighted right-edge cells whose values are also read in text. A keyboard-focusable local scroll region preserves narrow layouts. SVG samples are supplemental; text and the table are authoritative. Independent plot ranges are explicitly identified. No motion, flashing, audio, remote fonts or personal records. Browser tests cover representative viewports and motion preferences, not formal accessibility certification.
