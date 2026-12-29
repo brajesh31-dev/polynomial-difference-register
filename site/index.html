@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Polynomial Difference Register — exact finite differences</title>
+<meta name="description" content="Explore finite differences of bounded integer polynomials, their exact triangle and next declared-polynomial value.">
+<link rel="canonical" href="https://brajesh31-dev.github.io/polynomial-difference-register/">
+<link rel="stylesheet" href="./style.css"><link rel="icon" href="./art/register.svg"></head>
+<body><a class="skip" href="#bench">Skip to polynomial bench</a>
+<header><span>POLYNOMIAL / DIFFERENCE REGISTER</span><span>SEQUENCE STUDIES · PLATE 05</span></header>
+<main><section class="intro"><div><p class="label">FIVE SAMPLES / SUCCESSIVE DIFFERENCES</p>
+<h1>Subtract the row.<br>Reveal the degree.</h1>
+<p>Generate exact samples of a declared cubic or lower polynomial, calculate repeated forward differences and reconstruct the next value. This is an algebraic exercise, not forecasting or fitting real observations.</p></div>
+<img src="./art/register.svg" alt="Original geometric stepped difference diagram" width="180" height="120"></section>
+<div class="bench" id="bench"><section class="plate"><p class="label">APPLIED / DIFFERENCE TRIANGLE</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable difference triangle">
+<table><caption>Five applied samples and successive neighbor differences</caption>
+<thead id="heading"></thead><tbody id="rows"></tbody></table></div>
+<p id="applied-receipt" class="receipt"></p><p id="edge-receipt"></p>
+<p class="label">DECLARED SAMPLES / NEXT VALUE</p>
+<div class="plots"><figure><figcaption>Applied</figcaption><svg id="graph" viewBox="0 0 260 200" role="img" aria-label="Applied polynomial samples and next value"></svg></figure>
+<figure><figcaption>Draft</figcaption><svg id="draft-graph" viewBox="0 0 260 200" role="img" aria-label="Draft polynomial samples and next value"></svg></figure></div>
+<p id="plot-scale"></p><p id="draft-receipt" class="receipt draft"></p>
+<p>Each diagram scales its own vertical axis symmetrically around zero; compare numeric values rather than apparent slopes across drafts. Connected samples are a teaching trace, not a continuous curve.</p></section>
+<aside><p class="label">DECLARED POLYNOMIAL / DRAFT</p>
+<p>f(x) = ax³ + bx² + cx + d</p><div class="matrix">
+<label for="a">Cubic a<input id="a" type="number" min="-3" max="3" step="1" value="0"></label>
+<label for="b">Quadratic b<input id="b" type="number" min="-3" max="3" step="1" value="1"></label>
+<label for="c">Linear c<input id="c" type="number" min="-3" max="3" step="1" value="0"></label>
+<label for="d">Constant d<input id="d" type="number" min="-3" max="3" step="1" value="0"></label></div>
+<label for="start">First x (−2 to 2)</label><input id="start" type="number" min="-2" max="2" step="1" value="0">
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status"></p><p>History: <span id="history">0</span></p>
+<h2>Study polynomials</h2><div class="presets" id="presets"></div>
+<p>All coefficients are integers −3 to3. The next value is reconstructed by extending the known polynomial differences, not an estimate of unknown data.</p>
+</aside></div>
+<section class="notes"><h2>Read the differences</h2><p>Reference: <a href="https://dlmf.nist.gov/3.3">NIST DLMF interpolation</a>, divided differences and polynomial context. For equally spaced unit samples, repeated ordinary forward differences reduce a nonconstant polynomial's degree by one. A polynomial of degree at most three has a zero fourth difference.</p></section>
+</main><footer>Independent algebra education · declared polynomials only · no data prediction</footer><script type="module" src="./app.mjs"></script></body></html>
